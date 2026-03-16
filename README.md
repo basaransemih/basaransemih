@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Web Geliştirici | Meraklı Bir Öğrenci | AI Explorer</strong>
+  <strong>Web Geliştirici | Meraklı Bir Öğrenci</strong>
 </p>
 
 <p align="center">
@@ -19,13 +19,12 @@
 
 İnternette yer almayı, keşfetmeyi ve üretmeyi seviyorum. Kendimi bir "yazılımcı" olarak değil, teknolojinin sunduğu araçlarla (özellikle AI) kendi bilgi birikimimi birleştirerek ufak geliştirmeler yapmaya çalışan **meraklı bir öğrenci** olarak tanımlıyorum.
 
-- 🛠️ Şu an web teknolojileri ve AI entegrasyonları üzerinde deneyler yapıyorum.
-- 💡 Karmaşık görünen şeyleri basit çözümlerle dijital dünyaya taşımak ilgi alanım.
-- 🌱 Her gün yeni bir şeyler öğrenmek en büyük motivasyonum.
+- 🛠️ Şu an web teknolojileri ve AI entegrasyonları üzerinde araştırmalar yapıyorum.
+- 🌱 Kendi halinde bir Meta arama motoru geliştiriyorum.
 
 ---
 
-### 📊 GitHub İstatistiklerim (Dark Mode)
+### 📊 GitHub İstatistiklerim
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=basaransemih&show_icons=true&theme=dark&bg_color=000000&hide_border=true&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff" />
