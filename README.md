@@ -1,9 +1,4 @@
 # Merhaba, ben Semih! 👋
-
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/237609292?v=4" width="200" style="border-radius: 50%; border: 4px solid #fff;">
-</p>
-
 <p align="center">
   <strong>Web Geliştirici | Meraklı Bir Öğrenci</strong>
 </p>
