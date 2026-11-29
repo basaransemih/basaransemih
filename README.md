@@ -1,6 +1,6 @@
 # Merhaba, ben Semih! 👋
 <p align="center">
-  <strong>Web Geliştirici | Meraklı Bir Öğrenci</strong>
+  <strong>Web Geliştirici | Öğrenci</strong>
 </p>
 
 <p align="center">
@@ -10,16 +10,15 @@
 
 ---
 
-### 🔍 Hakkımda
+###  Hakkımda
 
 İnternette yer almayı, keşfetmeyi ve üretmeyi seviyorum. Kendimi bir "yazılımcı" olarak değil, teknolojinin sunduğu araçlarla (özellikle AI) kendi bilgi birikimimi birleştirerek ufak geliştirmeler yapmaya çalışan **meraklı bir öğrenci** olarak tanımlıyorum.
 
-- 🛠️ Şu an web teknolojileri ve AI entegrasyonları üzerinde araştırmalar yapıyorum.
-- 🌱 Kendi halinde bir Meta arama motoru geliştiriyorum.
+-  Şu an web teknolojileri ve AI entegrasyonları üzerinde araştırmalar yapıyorum.
 
 ---
 
-### 📊 GitHub İstatistiklerim
+###  GitHub İstatistiklerim
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=basaransemih&show_icons=true&theme=dark&bg_color=000000&hide_border=true&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff" />
@@ -28,7 +27,7 @@
 
 ---
 
-### 🛠️ Kullandığım Araçlar
+###  Kullandığım Araçlar
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,github,vscode,ai" />
@@ -36,7 +35,7 @@
 
 ---
 
-### 👋 Bana Ulaşın
+###  Bana Ulaşın
 
 <p align="left">
 <a href="https://github.com/basaransemih" target="blank"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="basaransemih" /></a>
