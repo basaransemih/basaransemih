@@ -1,46 +1,30 @@
-# Merhaba, ben Semih! 👋
-<p align="center">
-  <strong>Web Geliştirici | Öğrenci</strong>
-</p>
+[![Semih Başaran · Öğrenci, web ve Android geliştirici](assets/kapak.svg)](https://basaransemih.github.io/)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Learning-black?style=for-the-badge&logo=gitbook&logoColor=white">
-  <img src="https://img.shields.io/badge/Interests-AI%20%26%20Web-black?style=for-the-badge&logo=openai&logoColor=white">
-</p>
+**Merhaba, ben Semih!** Web ve Android uygulamaları geliştiren meraklı bir lise öğrencisiyim. Bazen defterimde takıldığım bir kimya sorusu, bazen de Bitlis’te karla kapanan bir köy yolu bana proje fikri veriyor.
 
----
+Öğrenirken yapay zekâdan da yararlanıyorum. En sevdiğim kısım, aynı soruna birkaç farklı çözüm deneyip hangisinin işe yaradığını görmek.
 
-###  Hakkımda
+[Portföyüm](https://basaransemih.github.io/) · [Tüm depolarım](https://github.com/basaransemih?tab=repositories) · [Posecret’i dene](https://posecret.vercel.app/)
 
-İnternette yer almayı, keşfetmeyi ve üretmeyi seviyorum. Kendimi bir "yazılımcı" olarak değil, teknolojinin sunduğu araçlarla (özellikle AI) kendi bilgi birikimimi birleştirerek ufak geliştirmeler yapmaya çalışan **meraklı bir öğrenci** olarak tanımlıyorum.
+## BinaryX ile Code Night v2.0
 
--  Şu an web teknolojileri ve AI entegrasyonları üzerinde araştırmalar yapıyorum.
+**Bitlis il birinciliği · Lise kategorisi**<br>
+17–18 Aralık 2026 · Bitlis Eren Üniversitesi
 
----
+> Kar yolları kapattığında bir köyden hastaneye hangi yoldan ulaşılabilir?
 
-###  GitHub İstatistiklerim
+BinaryX ekibimle o gece bu soruya yanıt aradık. Birlikte geliştirdiğimiz **Kış Kalkanı**, Bitlis’teki köy yollarının durumunu haritada gösteriyor. Bir yol kapandığında, açık yolları kullanarak ulaşılabilecek en yakın hastaneye rota hesaplıyor.
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=basaransemih&show_icons=true&theme=dark&bg_color=000000&hide_border=true&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=basaransemih&layout=compact&theme=dark&bg_color=000000&hide_border=true&title_color=ffffff&text_color=aaaaaa" />
-</p>
+<a href="https://basaransemih.github.io/#binaryx"><img src="assets/binaryx.jpg" width="520" alt="Code Night v2.0 sırasında BinaryX ekibinin çalışma masasına yapılan ziyaret"></a>
 
----
+[Kış Kalkanı kodları](https://github.com/basaransemih/BinaryX) · [Fotoğraf galerisi](https://basaransemih.github.io/#binaryx) · [BEÜ etkinlik haberi ve fotoğraf kaynağı](https://www.beu.edu.tr/Haberler/universitemizde-code-night-v2-0-ile-gencler-teknolojiyle-bulustu)
 
-###  Kullandığım Araçlar
+## Diğer projelerim
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,github,vscode,ai" />
-</p>
+- **[Posecret](https://github.com/basaransemih/posecret)** — Parolalarımı, gizli notlarımı ve tek kullanımlık doğrulama kodlarımı yönettiğim şifreli kasa. Web ve Android sürümleri aynı kasayı kullanıyor.
+- **[Victor Kimya](https://github.com/basaransemih/Victor-Kimya)** — Öğrenciler sorularının fotoğrafını yüklüyor. Öğretmenler ve diğer öğrenciler çözümü görselin üzerine çizerek anlatabiliyor.
+- **[PaperMod](https://github.com/basaransemih/blogger-papermod-theme) ve [Mataroa](https://github.com/basaransemih/blogger-mataroa-theme)** — Blogger için hazırladığım, okumaya odaklanan iki blog teması.
 
----
+## Kullandığım araçlar
 
-###  Bana Ulaşın
-
-<p align="left">
-<a href="https://github.com/basaransemih" target="blank"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="basaransemih" /></a>
-</p>
-
-<p align="right">
-  <i>"Yazılımcı değil, meraklı bir öğrenciyim."</i>
-</p>
+Web tarafında **TypeScript, SvelteKit ve Tailwind CSS**, Android tarafında **Java ve Capacitor** kullanıyorum. Verileri projeye göre **Supabase** veya **Firebase** ile yönetiyor, Android paketlerini **GitHub Actions** ile derliyorum.

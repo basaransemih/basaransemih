@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title">
+  <title id="title">Semih Başaran · Öğrenci / Web ve Android</title>
+  <defs>
+    <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#d6d3ca"/></pattern>
+    <clipPath id="cover"><rect width="1200" height="310" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#cover)">
+    <rect width="1200" height="310" fill="#f8f7f2"/>
+    <rect x="715" width="485" height="310" fill="url(#dots)"/>
+    <path d="M640 320 862 101 933 177 1056 44 1250 245V320Z" fill="#e7e5dd" stroke="#201f1d" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M792 170 862 101 923 166 887 154 864 174 844 149Z M977 129 1056 44 1137 128 1084 110 1061 132 1040 99 1015 126Z" fill="#fff" stroke="#201f1d" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M666 333Q815 177 950 223T1230 159V340Z" fill="#201f1d"/>
+    <path d="M753 326Q766 278 891 273T1042 222Q1052 207 1118 203" fill="none" stroke="#ff794a" stroke-width="5" stroke-linecap="round" stroke-dasharray="7 14"/>
+    <circle cx="1118" cy="203" r="12" stroke="#fff" stroke-width="5" fill="#ff5b27"/>
+    <g fill="none" stroke="#ff5b27" stroke-width="10" transform="translate(93 83) rotate(12)">
+      <path d="M0-32V32M-32 0H32M-23-23 23 23M23-23-23 23"/>
+    </g>
+    <text x="148" y="92" fill="#44423c" font-family="monospace" font-size="27" font-weight="bold">@basaransemih</text>
+    <text x="56" y="201" fill="#191917" font-family="Arial, sans-serif" font-size="90" letter-spacing="-5" font-weight="bold">Semih Başaran<tspan fill="#f25320">.</tspan></text>
+    <text x="64" y="261" fill="#44423c" font-family="Arial, sans-serif" font-size="32" font-weight="bold">Öğrenci  /  Web ve Android</text>
+  </g>
+</svg>
